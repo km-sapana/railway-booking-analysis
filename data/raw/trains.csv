@@ -1,0 +1,9 @@
+train_no,origin,destination,distance_km
+10101,Kanpur,New Delhi,440
+10102,Lucknow,Mumbai,1410
+10103,Kanpur,Lucknow,75
+10104,New Delhi,Jaipur,310
+10105,Kanpur,Kolkata,1010
+10106,Varanasi,New Delhi,760
+10107,Prayagraj,Kanpur,195
+10108,Lucknow,Dehradun,545
