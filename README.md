@@ -1,6 +1,6 @@
 # Railway Booking Analysis
 
-[![CI](https://github.com/sapana225/railway-booking-analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/sapana225/railway-booking-analysis/actions/workflows/ci.yml)
+[![CI](https://github.com/km-sapana/railway-booking-analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/km-sapana/railway-booking-analysis/actions/workflows/ci.yml)
 
 Cleans a messy export of train bookings with Python, loads it into an SQLite database, answers
 business questions in SQL, and writes an Excel MIS report with charts.
@@ -53,7 +53,7 @@ The raw file has 5,064 rows and 4,915 are kept. Every rejected row is saved with
 Needs Python 3.12 or newer.
 
 ```bash
-git clone https://github.com/sapana225/railway-booking-analysis.git
+git clone https://github.com/km-sapana/railway-booking-analysis.git
 cd railway-booking-analysis
 python -m venv .venv
 .venv\Scripts\activate          # Mac or Linux: source .venv/bin/activate
